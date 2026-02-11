@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Business Card</string>
+    <string name="full_name">Lubenets Alexander Andreevich</string>
+    <string name="title">Android Developer</string>
+    <string name="group_info">Б23-191-3</string>
+    <string name="phone_number">+7 (982) 838-52-20</string>
+    <string name="social_handle">@el1mo2104</string>
+    <string name="email_address">el1mo2104@gmail.com</string>
+    <string name="logo_description">Android Logo</string>
+    <string name="phone_icon_description">Phone</string>
+    <string name="share_icon_description">Share</string>
+    <string name="email_icon_description">Email</string>
+    <string name="group_icon_description">Group</string>
+</resources>

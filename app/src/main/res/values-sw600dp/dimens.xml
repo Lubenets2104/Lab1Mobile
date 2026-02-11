@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logo -->
+    <dimen name="logo_size">180dp</dimen>
+    <dimen name="logo_padding">12dp</dimen>
+
+    <!-- Text sizes (larger for tablets) -->
+    <dimen name="text_name">48sp</dimen>
+    <dimen name="text_title">22sp</dimen>
+    <dimen name="text_contact">20sp</dimen>
+    <dimen name="text_group">18sp</dimen>
+
+    <!-- Spacing -->
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">12dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+    <dimen name="spacing_section">64dp</dimen>
+
+    <!-- Contact section -->
+    <dimen name="contact_icon_size">32dp</dimen>
+    <dimen name="contact_icon_spacing">20dp</dimen>
+    <dimen name="divider_thickness">1dp</dimen>
+    <dimen name="contact_section_width">400dp</dimen>
+</resources>

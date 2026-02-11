@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Визитка</string>
+    <string name="full_name">Лубенец Александр Андреевич</string>
+    <string name="title">Android-разработчик</string>
+    <string name="group_info">Б23-191-3</string>
+    <string name="phone_number">+7 (982) 838-52-20</string>
+    <string name="social_handle">@el1mo2104</string>
+    <string name="email_address">el1mo2104@gmail.com</string>
+    <string name="logo_description">Логотип Android</string>
+    <string name="phone_icon_description">Телефон</string>
+    <string name="share_icon_description">Поделиться</string>
+    <string name="email_icon_description">Эл. почта</string>
+    <string name="group_icon_description">Группа</string>
+</resources>
