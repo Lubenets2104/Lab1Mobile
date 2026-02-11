@@ -1,5 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="black">#FF000000</color>
+    <color name="background_green">#FFD4E9D6</color>
+    <color name="dark_green">#FF006D3B</color>
+    <color name="logo_background">#FF073042</color>
+    <color name="text_primary">#FF1B1B1B</color>
+    <color name="text_secondary">#FF006D3B</color>
+    <color name="icon_tint">#FF006D3B</color>
+    <color name="divider">#FFB0BEC5</color>
     <color name="white">#FFFFFFFF</color>
 </resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Logo (smaller in landscape to fit) -->
+    <dimen name="logo_size">90dp</dimen>
+    <dimen name="logo_padding">6dp</dimen>
+
+    <!-- Text sizes -->
+    <dimen name="text_name">28sp</dimen>
+    <dimen name="text_title">14sp</dimen>
+    <dimen name="text_contact">14sp</dimen>
+    <dimen name="text_group">12sp</dimen>
+
+    <!-- Spacing (reduced for landscape) -->
+    <dimen name="spacing_small">2dp</dimen>
+    <dimen name="spacing_medium">6dp</dimen>
+    <dimen name="spacing_large">12dp</dimen>
+    <dimen name="spacing_xlarge">16dp</dimen>
+    <dimen name="spacing_section">24dp</dimen>
+
+    <!-- Contact section -->
+    <dimen name="contact_icon_size">20dp</dimen>
+    <dimen name="contact_icon_spacing">12dp</dimen>
+    <dimen name="divider_thickness">1dp</dimen>
+    <dimen name="contact_section_width">260dp</dimen>
+</resources>
